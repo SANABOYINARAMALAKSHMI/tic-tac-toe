@@ -1,0 +1,13 @@
+{
+  "name": "My App",
+  "short_name": "App",
+  "start_url": "file:///F:/tic-tac-toe/index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#000000",
+  "icons": [{
+    "src": "file:///F:/tic-tac-toe/icon.png",
+    "sizes": "192x192",
+    "type": "image/png"
+  }]
+}

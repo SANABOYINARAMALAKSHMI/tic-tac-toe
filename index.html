@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tic Tac Toe</title>
+  <link rel="manifest" href="file:///F:/tic-tac-toe/manifest.json">
+<script>
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('file:///F:/tic-tac-toe/service-worker.js');
+}
+</script>
+  <link rel="stylesheet" href="file:///F:/tic-tac-toe/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🔥 Tic Tac Toe</h1>
+    <h3 id="status">Player X Turn</h3>
+    <div class="board" id="board"></div>
+    <div class="controls">
+      <button onclick="restartGame()">Restart</button>
+      <button onclick="toggleMode()">Switch Mode</button>
+    </div>
+    <p id="mode">Mode: Player vs AI 🤖</p>
+  </div>
+  <script src="file:///F:/tic-tac-toe/script.js"></script>
+</body>
+</html>
